@@ -4,4 +4,6 @@ A weather-adaptive heat-strain monitoring system for construction workers. A lig
 # Objective
 To design and prototype a low-cost, lightweight wearable monitoring system for construction workers. It combines body measurements with site weather, processes them in the cloud, and gives each worker a staged vibration alert while keeping the supervisor informed.
 # System Architecture
-<img width="1354" height="1374" alt="architecture" src="https://github.com/user-attachments/assets/69595931-8061-43ce-8e55-298068a99d26" />
+<p align="center">
+  <img width="600" alt="architecture" src="https://github.com/user-attachments/assets/69595931-8061-43ce-8e55-298068a99d26" />
+</p>
