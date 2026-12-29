@@ -8,6 +8,7 @@ To design and prototype a low-cost, lightweight wearable monitoring system for c
   <img width="600" alt="architecture" src="https://github.com/user-attachments/assets/69595931-8061-43ce-8e55-298068a99d26" />
 </p>
 # Components
+
 | Unit | Component | Role |
 | :--- | :--- | :--- |
 | Wearable node | Seeed Studio XIAO nRF52840 | Controller: reads the sensors over I2C,  motor control, BLE radio, sleeps between readings |
