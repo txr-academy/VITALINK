@@ -7,7 +7,7 @@ To design and prototype a low-cost, lightweight wearable monitoring system for c
 <p align="center">
   <img width="600" alt="architecture" src="https://github.com/user-attachments/assets/69595931-8061-43ce-8e55-298068a99d26" />
 </p>
-# Components
+# **Components**
 
 | Unit | Component | Role |
 | :--- | :--- | :--- |
